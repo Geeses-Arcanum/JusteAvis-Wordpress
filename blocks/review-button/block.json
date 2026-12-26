@@ -1,0 +1,15 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "juste-avis/review-button",
+    "version": "0.1.0",
+    "title": "JusteAvis review button",
+    "category": "widgets",
+    "icon": "thumbs-up",
+    "description": "Add a button that opens the JusteAvis review form in a new tab.",
+    "textdomain": "juste-avis",
+    "supports": {
+        "html": false
+    },
+    "editorScript": "juste-avis-editor"
+}

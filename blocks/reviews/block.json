@@ -1,0 +1,15 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "juste-avis/reviews",
+    "version": "0.1.0",
+    "title": "JusteAvis testimonials",
+    "category": "widgets",
+    "icon": "format-quote",
+    "description": "Display published JusteAvis testimonials from the connected widget.",
+    "textdomain": "juste-avis",
+    "supports": {
+        "html": false
+    },
+    "editorScript": "juste-avis-editor"
+}

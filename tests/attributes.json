@@ -1,0 +1,354 @@
+{
+    "label": {
+        "elements": [
+            "review-button"
+        ],
+        "type": "text"
+    },
+    "count": {
+        "elements": [
+            "reviews"
+        ],
+        "type": "integer",
+        "min": 1,
+        "max": 12
+    },
+    "sort": {
+        "elements": [
+            "reviews"
+        ],
+        "type": "enum",
+        "values": [
+            "latest",
+            "highest_justeavis"
+        ]
+    },
+    "layout": {
+        "elements": [
+            "reviews"
+        ],
+        "type": "enum",
+        "values": [
+            "list",
+            "badge",
+            "strip"
+        ]
+    },
+    "lang": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "en",
+            "fr",
+            "bg",
+            "hr",
+            "cs",
+            "da",
+            "nl",
+            "et",
+            "fi",
+            "de",
+            "el",
+            "hu",
+            "ga",
+            "it",
+            "lv",
+            "lt",
+            "mt",
+            "pl",
+            "pt",
+            "ro",
+            "sk",
+            "sl",
+            "es",
+            "sv"
+        ]
+    },
+    "auto-detect": {
+        "elements": [
+            "reviews"
+        ],
+        "type": "boolean"
+    },
+    "light-theme": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "classic",
+            "frost"
+        ]
+    },
+    "dark-theme": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "dusk",
+            "midnight"
+        ]
+    },
+    "theme-mode": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "light",
+            "dark",
+            "auto",
+            "manual"
+        ]
+    },
+    "appearance": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "light",
+            "dark"
+        ]
+    },
+    "light-color-preset": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "default",
+            "high_contrast"
+        ]
+    },
+    "dark-color-preset": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "enum",
+        "values": [
+            "default",
+            "high_contrast"
+        ]
+    },
+    "light-surface": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-surface": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-panel": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-panel": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-inset": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-inset": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-border": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-border": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-highlight": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-highlight": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-shadow": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-shadow": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-muted": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-muted": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-accent": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-accent": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-accent-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-accent-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-rating": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-rating": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-provenance": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-provenance": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-provenance-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-provenance-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-cta": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-cta": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "light-cta-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    },
+    "dark-cta-text": {
+        "elements": [
+            "reviews",
+            "review-button"
+        ],
+        "type": "color"
+    }
+}

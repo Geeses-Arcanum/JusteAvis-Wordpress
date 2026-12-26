@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Write the installable plugin zip from the committed files.
+set -Eeuo pipefail
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
+
+ref="${1:-HEAD}"
+target="dist/juste-avis.zip"
+
+mkdir -p dist
+rm -f "$target"
+git archive --format=zip --prefix=juste-avis/ --output="$target" "$ref" \
+    LICENSE assets blocks includes juste-avis.php readme.txt uninstall.php
+
+printf '%s\n' "$target"

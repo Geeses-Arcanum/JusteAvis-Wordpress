@@ -1,0 +1,18 @@
+{
+    "name": "geeses-arcanum/juste-avis-wordpress",
+    "description": "Tests for the JusteAvis WordPress plugin. The plugin itself needs no Composer packages.",
+    "license": "GPL-2.0-or-later",
+    "type": "wordpress-plugin",
+    "require-dev": {
+        "pestphp/pest": "^5.0"
+    },
+    "scripts": {
+        "test": "pest --colors=always"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "sort-packages": true
+    }
+}

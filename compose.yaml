@@ -1,0 +1,47 @@
+# A local WordPress with this folder installed as the plugin: http://localhost:8081
+services:
+    wordpress:
+        image: wordpress:7.2-apache
+        depends_on:
+            db:
+                condition: service_healthy
+        ports:
+            - '127.0.0.1:8081:80'
+        environment: &wordpress-environment
+            WORDPRESS_DB_HOST: db
+            WORDPRESS_DB_NAME: wordpress
+            WORDPRESS_DB_USER: wordpress
+            WORDPRESS_DB_PASSWORD: wordpress
+            WORDPRESS_DEBUG: '1'
+        volumes:
+            - wordpress:/var/www/html
+            - .:/var/www/html/wp-content/plugins/juste-avis:ro
+
+    cli:
+        image: wordpress:cli
+        profiles: [cli]
+        user: '33:33'
+        depends_on:
+            - wordpress
+        environment: *wordpress-environment
+        volumes:
+            - wordpress:/var/www/html
+            - .:/var/www/html/wp-content/plugins/juste-avis:ro
+
+    db:
+        image: mariadb:11
+        environment:
+            MARIADB_DATABASE: wordpress
+            MARIADB_USER: wordpress
+            MARIADB_PASSWORD: wordpress
+            MARIADB_RANDOM_ROOT_PASSWORD: '1'
+        healthcheck:
+            test: ['CMD', 'healthcheck.sh', '--connect', '--innodb_initialized']
+            interval: 2s
+            retries: 60
+        volumes:
+            - db:/var/lib/mysql
+
+volumes:
+    db:
+    wordpress:
