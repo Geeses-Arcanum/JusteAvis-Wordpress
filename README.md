@@ -4,6 +4,20 @@ Show the customer reviews from your [JusteAvis](https://justeavis.com/) page on 
 
 For installation, settings, shortcode attributes and the external services it uses, see [readme.txt](readme.txt).
 
+## Screenshots
+
+The reviews on a page, shown with sample data:
+
+![A WordPress page titled "What our customers say" with two sample reviews and a "Leave a review" button](.wordpress-org/screenshot-1.png)
+
+The testimonials block in the editor, with its settings in the sidebar:
+
+![The WordPress block editor with the JusteAvis testimonials block selected](.wordpress-org/screenshot-2.png)
+
+Settings > JusteAvis, where you paste the embed code once:
+
+![The JusteAvis settings page with the connected workspace and the embed code field](.wordpress-org/screenshot-3.png)
+
 ## What is where
 
 | Path | What it is |
